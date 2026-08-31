@@ -5,6 +5,9 @@ An interactive client-support prototype for handling renter lockouts during acti
 ## Live Prototype
 
 [Open the working 1Now Lockout Support prototype](https://claude.ai/public/artifacts/1fc0ff2a-4ee2-4b43-b1d1-c8779ddf6df2)
+## Source Code
+
+[View the Claude-generated React/JSX source code](src/LockoutSupportTool.jsx)
 
 ## Problem
 
